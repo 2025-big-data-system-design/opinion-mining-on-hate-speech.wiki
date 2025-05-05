@@ -1,7 +1,7 @@
 ## 📰 프로젝트 소개
  
 ### 🧠 댓글 감정 분석을 통한 뉴스 여론 분석
-  - **참고 연구:** [**"Emotion Analysis of Public Opinion in University Communities"** (Applied Sciences, MDPI, 2024)](https://www.mdpi.com/2076 3417/15/4/2148) 논문에서 아이디어를 얻음  
+  - **참고 연구:** [**"Emotion Analysis of Public Opinion in University Communities" (Applied Sciences, MDPI, 2024)**](https://www.mdpi.com/2076-3417/15/4/2148)
   - **연구 내용:** 온라인 커뮤니티 내 이슈에 대한 감정 흐름을 분석해, 논란이 발생하고 격화되는 시점에 감정 표현이 어떻게 변화하는지를 확인함  
   - **핵심 시사점:** 댓글에 담긴 감정의 방향을 분석함으로써, 갈등이 형성되고 퍼지는 흐름을 추적할 수 있다는 점을 보여줌
 
