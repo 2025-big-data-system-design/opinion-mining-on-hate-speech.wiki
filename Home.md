@@ -88,6 +88,31 @@
     }
   ]
   ```
+#### 가공 후 데이터셋
+
+- 구성 요소:
+
+  | 필드명             | 설명 |
+  |--------------------|------|
+  | `news_title`       | 뉴스 기사 제목 |
+  | `comment_text`     | 댓글 원문 텍스트 |
+  | `is_offensive`     | 해당 댓글이 공격적인지를 나타내는 Boolean 값 (`true` / `false`) |
+  | `target_type`      | 공격의 대상 유형 (`group`, `individual`, 등) |
+  | `target_group`     | 공격 대상 집단 (예: `others-feminist`) |
+  | `offensive_phrase` | 댓글 중 공격성이 드러나는 부분만 추출한 텍스트 |
+
+- 예시:
+
+  ```json
+  {
+    "news_title": "페미니즘이 범죄가 되는 나라 [삶과 문화]",
+    "comment_text": "남녀평등 주장할 거면 여성징병제에도 동의하라고ㅋㅋㅋ 그리고 내 말에 그냥 시비만 걸지 말고 혜택은 다 쳐받으면서 왜 차별받는다고 말하는지 말해보라고ㅋㅋㅋ",
+    "is_offensive": true,
+    "target_type": "group",
+    "target_group": "others-feminist",
+    "offensive_phrase": "쳐받으면서 왜 차별받는다고 말하는지 말해보라고ㅋㅋㅋ"
+  }
+  ```
 
 
 
