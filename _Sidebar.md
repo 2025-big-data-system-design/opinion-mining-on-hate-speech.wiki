@@ -5,8 +5,8 @@
 
 ### ⚙️ 구현 구조
 - [📁 프로젝트 파일 구조](https://github.com/2025-big-data-system-design/opinion-mining-on-hate-speech/wiki/프로젝트-파일-구조)
-- [🛠️ Aggregate 파이프라인 구성](https://github.com/2025-big-data-system-design/opinion-mining-on-hate-speech/wiki/Aggregate-파이프라인)
-- [🔖 MongoDB 인덱싱 설정](https://github.com/2025-big-data-system-design/opinion-mining-on-hate-speech/wiki/인덱싱-설정)
+- [🛠️ Aggregate 파이프라인 구성](https://github.com/2025-big-data-system-design/opinion-mining-on-hate-speech/wiki/Aggregate-파이프라인-구성)
+- [🔖 MongoDB 인덱싱 설정](https://github.com/2025-big-data-system-design/opinion-mining-on-hate-speech/wiki/MongoDB-인덱싱-설정)
 
 ### 📊 혐오 표현 분석
 - [👨‍👩‍👧‍👦 성별 차별 분석](https://github.com/2025-big-data-system-design/opinion-mining-on-hate-speech/wiki/성별-차별-분석)
