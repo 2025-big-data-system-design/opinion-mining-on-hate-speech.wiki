@@ -1,6 +1,4 @@
-## 🛠️ Aggregate 파이프라인 구성
-
-### 🔹 get_offensive_pipeline
+## 🔹 get_offensive_pipeline
 
 #### 📌 match_offensive_with_group
 
