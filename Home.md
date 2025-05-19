@@ -25,6 +25,7 @@
 
 ### 🗃️ 데이터셋
 - [🗃️ 데이터셋](https://github.com/2025-big-data-system-design/opinion-mining-on-hate-speech/wiki/데이터셋)
+- [🎯 공격의 대상 분류](https://github.com/2025-big-data-system-design/opinion-mining-on-hate-speech/wiki/공격의-대상-분류)
 
 ### ⚙️ 구현 구조
 - [📁 프로젝트 파일 구조](https://github.com/2025-big-data-system-design/opinion-mining-on-hate-speech/wiki/프로젝트-파일-구조)
