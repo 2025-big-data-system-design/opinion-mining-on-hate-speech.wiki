@@ -23,8 +23,8 @@
 
 ## 📑 문서 가이드
 
-### 🗃️ 데이터 구성
-- [📂 데이터셋](https://github.com/2025-big-data-system-design/opinion-mining-on-hate-speech/wiki/데이터셋)
+### 🗃️ 데이터셋
+- [🗃️ 데이터셋](https://github.com/2025-big-data-system-design/opinion-mining-on-hate-speech/wiki/데이터셋)
 
 ### ⚙️ 구현 구조
 - [📁 프로젝트 파일 구조](https://github.com/2025-big-data-system-design/opinion-mining-on-hate-speech/wiki/프로젝트-파일-구조)
