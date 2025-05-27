@@ -1,37 +1,31 @@
-## 📰 프로젝트 소개
- 
-### 🧠 댓글 기반 혐오 표현 및 비판 대상 분석 프로젝트
+> 📌 이 프로젝트는 [pkdone/sharded-mongodb-docker](https://github.com/pkdone/sharded-mongodb-docker)의 원본 저장소를 기반으로 실행됩니다.  
+> 원저작자: Paul Done / 라이선스: MIT License
 
-- **분석 목표**  
-  뉴스 기사 댓글에 포함된 타겟 그룹을 기반으로,  
-  **어떤 집단(성별, 정치 성향, 인종)이 가장 많이 공격받았는지**를 정량적으로 분석합니다.
+## 🧩 프로젝트 소개: Docker를 이용한 로컬 MongoDB 샤딩 구성
 
-- **핵심 시사점**  
-  - 어떤 집단이 반복적으로 혐오 표현의 대상이 되는지를 확인할 수 있습니다.  
-  - 대중이 특정 성별, 정치 성향, 인종을 어떻게 바라보는지 파악할 수 있습니다.  
-  - 혐오가 집중되는 패턴을 시각화하여 쉽게 이해할 수 있습니다.
+### 🎯 목적
 
-- **프로젝트 핵심 기능**  
-  - **성별 차별 분석:**  
-    연도별로 가장 많이 비판받은 성별 집단을 **막대 차트**로 시각화  
-  - **정치 성향 분석:**  
-    정당 또는 정치 집단이 받은 비판 비율을 연도별 **도넛형 파이 차트**로 시각화  
-  - **인종 차별 분석:**  
-    인종별 공격 비율을 연도별 **히트맵**으로 표현하여 구조적 차별 양상 파악
+MongoDB에서 샤딩(Sharding) 및 레플리카셋(Replica Set)을 구성할 때,  
+기존 방식은 `cmd` 창을 여러 개 띄워 수동으로 설정해야 했고,  
+이 과정은 **복잡하고 반복적인 작업**이 많아 유지·협업·확장 모두에 비효율적이라고 판단했습니다.
 
 ---
 
-## 📑 문서 가이드
+### 🔍 도입 배경
 
-### 🗃️ 데이터셋
-- [🗃️ 데이터셋](https://github.com/2025-big-data-system-design/opinion-mining-on-hate-speech/wiki/데이터셋)
-- [🎯 공격의 대상 분류](https://github.com/2025-big-data-system-design/opinion-mining-on-hate-speech/wiki/공격의-대상-분류)
+- **팀 프로젝트**에서 레플리카/샤딩 구성이 반복적으로 필요한 상황이 있었고  
+- 현실적으로 **서비스 환경에서도 CLI 명령을 수작업으로 구성하는 방식은 어렵다**고 판단  
+- 해결책을 찾던 중, GitHub에서 [sharded-mongodb-docker](https://github.com/pkdone/sharded-mongodb-docker) 프로젝트를 발견
 
-### ⚙️ 구현 구조
-- [📁 프로젝트 파일 구조](https://github.com/2025-big-data-system-design/opinion-mining-on-hate-speech/wiki/프로젝트-파일-구조)
+---
 
-### 🛠️ 파이프라인 구성
-- [🚨 공격성 파이프라인 구성](https://github.com/2025-big-data-system-design/opinion-mining-on-hate-speech/wiki/공격성-파이프라인-구성)
-- [👨‍👩‍👧‍👦 성별 파이프라인 구성](https://github.com/2025-big-data-system-design/opinion-mining-on-hate-speech/wiki/성별-파이프라인-구성)
-- [🏛️ 정치 성향 파이프라인 구성](https://github.com/2025-big-data-system-design/opinion-mining-on-hate-speech/wiki/정치-성향-파이프라인-구성)
-- [🌍 인종 파이프라인 구성](https://github.com/2025-big-data-system-design/opinion-mining-on-hate-speech/wiki/인종-파이프라인-구성)
+### ⚙️ 적용 목표
+
+1. **Docker 환경에 익숙해지기**
+2. 복잡한 수작업 없이, **명령어 한 줄로 샤딩 클러스터 실행**
+3. MongoDB 레플리카/샤딩 설정을 유지한 상태로 **컴퓨터 재부팅 후에도 안정적으로 재시작**
+4. Compass 및 mongosh를 통한 **샤딩 클러스터 연결/확인 작업 자동화 수준 확보**
+
+---
+
+
